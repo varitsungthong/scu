@@ -1,0 +1,25 @@
+{
+  "python": "3.14.6",
+  "sysconfig_platform": "win-amd64",
+  "os_system": "Windows",
+  "os_release": "11",
+  "machine": "AMD64",
+  "ifcopenshell_attr_version": "0.9.0.post1",
+  "requirements_lock_sha256": "6005591315cc9f64754f727ed541c121ae473ed876d7659c3a07bb31091f79c9",
+  "packages": {
+    "ifcopenshell": "0.9.0.post1",
+    "ifcclash": "0.9.0",
+    "numpy": "2.5.5",
+    "trimesh": "5.2.2",
+    "scipy": "1.18.1",
+    "networkx": "3.7"
+  },
+  "checks": {
+    "trimesh_box_watertight": true,
+    "trimesh_box_components": 1,
+    "trimesh_box_non_manifold_edges": 0,
+    "create_shape_verts": 8,
+    "create_shape_tris": 12,
+    "ifcclash_smoke_clashes": 1
+  }
+}
