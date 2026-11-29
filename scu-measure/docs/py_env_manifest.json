@@ -1,8 +1,8 @@
 {
-  "python": "3.14.6",
+  "python": "3.14.5",
   "sysconfig_platform": "win-amd64",
   "os_system": "Windows",
-  "os_release": "11",
+  "os_release": "10",
   "machine": "AMD64",
   "ifcopenshell_attr_version": "0.9.0.post1",
   "requirements_lock_sha256": "6005591315cc9f64754f727ed541c121ae473ed876d7659c3a07bb31091f79c9",

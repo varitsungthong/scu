@@ -1,19 +1,13 @@
-**/target/
-*.exe
-*.pdb
-tempCodeRunnerFile.*
-*.txt
-
-
+# Python virtual environment & caches (any depth)
 .venv/
 __pycache__/
 *.pyc
 .pytest_cache/
 
-
+# Rust build artifacts (any depth)
 **/target/
 
-
-data/*.ifc
-data/*.scu
-results/*.csv
+# Large IFC models, generated datasets, and raw benchmark outputs
+**/data/*.ifc
+**/data/*.scu
+**/results/*.csv
