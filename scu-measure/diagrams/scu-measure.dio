@@ -1,0 +1,150 @@
+<mxfile host="65bd71144e">
+    <diagram id="0f3NpipXxgth3xHynMCR" name="Page-1">
+        <mxGraphModel dx="774" dy="456" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="2336" math="1" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="cFBXKAGSMNDrnju5-nTz-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#4D4D4D;" value="" vertex="1">
+                    <mxGeometry height="340" width="220" x="100" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="cFBXKAGSMNDrnju5-nTz-20" edge="1" parent="1" source="cFBXKAGSMNDrnju5-nTz-4" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontColor=#999999;strokeColor=#999999;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="210" y="210" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="cFBXKAGSMNDrnju5-nTz-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;strokeColor=#666666;fontColor=#FFFFFF;fontFamily=IBM Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBM%2BPlex%2BSerif;align=center;" value="Check Runtime" vertex="1">
+                    <mxGeometry height="40" width="160" x="130" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="cFBXKAGSMNDrnju5-nTz-21" edge="1" parent="1" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#999999;" target="cFBXKAGSMNDrnju5-nTz-10">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="210" y="250" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="cFBXKAGSMNDrnju5-nTz-23" edge="1" parent="1" source="cFBXKAGSMNDrnju5-nTz-10" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fillColor=#999999;strokeColor=#999999;" target="cFBXKAGSMNDrnju5-nTz-12">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="cFBXKAGSMNDrnju5-nTz-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;strokeColor=#4D4D4D;fontColor=#FFFFFF;fontFamily=IBM Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBM%2BPlex%2BSerif;align=center;" value="Check Trimesh" vertex="1">
+                    <mxGeometry height="40" width="160" x="130" y="270" as="geometry"/>
+                </mxCell>
+                <mxCell id="cFBXKAGSMNDrnju5-nTz-27" edge="1" parent="1" source="cFBXKAGSMNDrnju5-nTz-12" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#CCCCCC;" target="cFBXKAGSMNDrnju5-nTz-25">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="cFBXKAGSMNDrnju5-nTz-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;strokeColor=#666666;fontColor=#FFFFFF;fontFamily=IBM Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBM%2BPlex%2BSerif;align=center;" value="&lt;span style=&quot;color: rgb(255, 255, 255);&quot;&gt;Check IFC and Clash&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="40" width="160" x="130" y="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="cFBXKAGSMNDrnju5-nTz-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#CCCCCC,#EDEDED);" value="verify_py_env.py" vertex="1">
+                    <mxGeometry height="30" width="100" x="160" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="cFBXKAGSMNDrnju5-nTz-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;strokeColor=#666666;fontColor=#FFFFFF;fontFamily=IBM Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBM%2BPlex%2BSerif;align=center;" value="Check Lockfile" vertex="1">
+                    <mxGeometry height="40" width="160" x="130" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="cFBXKAGSMNDrnju5-nTz-25" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#666666;labelBorderColor=none;strokeColor=none;fontColor=#FFFFFF;" value="py_env_manifest.json" vertex="1">
+                    <mxGeometry height="50" width="160" x="130" y="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-22" edge="1" parent="1" source="i_FrTqP7inuhJSPG3mb8-2" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="U8MLlMiGvlmPcB8xOkoO-21">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_FrTqP7inuhJSPG3mb8-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#4D4D4D;" value="" vertex="1">
+                    <mxGeometry height="388" width="291" x="268" y="556" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_FrTqP7inuhJSPG3mb8-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#4d4d4d, #33FFFF);strokeColor=none;fontFamily=IBM Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBM%2BPlex%2BSerif;align=center;shadow=0;fontColor=#FFFFFF;" value="" vertex="1">
+                    <mxGeometry height="122" width="393" x="350" y="367" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_FrTqP7inuhJSPG3mb8-18" edge="1" parent="1" source="i_FrTqP7inuhJSPG3mb8-14" style="edgeStyle=none;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="i_FrTqP7inuhJSPG3mb8-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_FrTqP7inuhJSPG3mb8-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#CCCCCC,#EDEDED);" value="run_ifcclash.py" vertex="1">
+                    <mxGeometry height="30" width="100" x="363.5" y="556" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-6" edge="1" parent="1" source="U8MLlMiGvlmPcB8xOkoO-1" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.475;entryY=-0.021;entryDx=0;entryDy=0;rounded=0;curved=1;curveGeometry=1;entryPerimeter=0;" target="i_FrTqP7inuhJSPG3mb8-14">
+                    <mxGeometry relative="1" x="-0.2144" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="419.83" y="495.17"/>
+                            <mxPoint x="424.29" y="516.94"/>
+                            <mxPoint x="419.83" y="526.19"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=IBM Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBM%2BPlex%2BSerif;align=center;fillColor=#666666;fontColor=light-dark(#FFFFFF,#EDEDED);strokeColor=none;" value="IFC Files" vertex="1">
+                    <mxGeometry height="65" width="160" x="368" y="402" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#CCCCCC,#EDEDED);fontFamily=IBS Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBS%2BPlex%2BSerif;" value="&lt;span style=&quot;color: rgb(204, 204, 204);&quot;&gt;Input Layer: IFC ingestion&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="30" width="152.5" x="470.25" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=IBM Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBM%2BPlex%2BSerif;align=center;fillColor=#666666;fontColor=#FFFFFF;strokeColor=none;" value="Clash Configuration" vertex="1">
+                    <mxGeometry height="62.5" width="160" x="548" y="404.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-7" edge="1" parent="1" source="U8MLlMiGvlmPcB8xOkoO-3" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;rounded=0;curved=1;curveGeometry=1;" target="i_FrTqP7inuhJSPG3mb8-14">
+                    <mxGeometry relative="1" x="-0.1885" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="599.89" y="510.78"/>
+                            <mxPoint x="480.36" y="494.89"/>
+                            <mxPoint x="442.81" y="539.16"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-11" edge="1" parent="1" source="U8MLlMiGvlmPcB8xOkoO-9" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="U8MLlMiGvlmPcB8xOkoO-10">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;strokeColor=#666666;fontColor=#FFFFFF;fontFamily=IBM Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBM%2BPlex%2BSerif;align=center;" value="Load IFC Models" vertex="1">
+                    <mxGeometry height="40" width="160" x="320" y="586" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-13" edge="1" parent="1" source="U8MLlMiGvlmPcB8xOkoO-10" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="U8MLlMiGvlmPcB8xOkoO-12">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;strokeColor=#666666;fontColor=#FFFFFF;fontFamily=IBM Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBM%2BPlex%2BSerif;align=center;" value="IfcOpenShell Geometry Processing" vertex="1">
+                    <mxGeometry height="40" width="160" x="320" y="652" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-15" edge="1" parent="1" source="U8MLlMiGvlmPcB8xOkoO-12" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="U8MLlMiGvlmPcB8xOkoO-14">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;strokeColor=#666666;fontColor=#FFFFFF;fontFamily=IBM Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBM%2BPlex%2BSerif;align=center;" value="Triangulated Geometry" vertex="1">
+                    <mxGeometry height="40" width="160" x="320" y="718" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-18" edge="1" parent="1" source="U8MLlMiGvlmPcB8xOkoO-14" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="U8MLlMiGvlmPcB8xOkoO-17">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="412.81" y="836.81"/>
+                            <mxPoint x="442.71" y="838.12"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;strokeColor=#666666;fontColor=#FFFFFF;fontFamily=IBM Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBM%2BPlex%2BSerif;align=center;" value="Geometry Tree&amp;nbsp; (BVH)" vertex="1">
+                    <mxGeometry height="40" width="160" x="320" y="784" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;strokeColor=#666666;fontColor=#FFFFFF;fontFamily=IBM Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBM%2BPlex%2BSerif;align=center;" value="Clash Detection" vertex="1">
+                    <mxGeometry height="40" width="160" x="362" y="877" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-19" edge="1" parent="1" source="U8MLlMiGvlmPcB8xOkoO-3" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;rounded=0;curved=1;curveGeometry=1;" target="U8MLlMiGvlmPcB8xOkoO-17">
+                    <mxGeometry relative="1" x="-0.0318" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="610.15" y="701.49"/>
+                            <mxPoint x="506.96" y="790.81"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#4d4d4d, #33FFFF);strokeColor=none;fontFamily=IBM Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBM%2BPlex%2BSerif;align=center;shadow=0;fontColor=#FFFFFF;" value="" vertex="1">
+                    <mxGeometry height="122" width="589" x="162" y="995" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#CCCCCC,#EDEDED);fontFamily=IBS Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBS%2BPlex%2BSerif;" value="&lt;span style=&quot;color: rgb(204, 204, 204);&quot;&gt;Output Layer:&amp;nbsp; Results and Statistics.&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="30" width="186.75" x="363.5" y="995" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;strokeColor=#666666;fontColor=#FFFFFF;fontFamily=IBM Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBM%2BPlex%2BSerif;align=center;" value="clash_results.json" vertex="1">
+                    <mxGeometry height="40" width="160" x="185" y="1039" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;strokeColor=#666666;fontColor=#FFFFFF;fontFamily=IBM Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBM%2BPlex%2BSerif;align=center;" value="run_metadata.json" vertex="1">
+                    <mxGeometry height="40" width="160" x="374" y="1039" as="geometry"/>
+                </mxCell>
+                <mxCell id="U8MLlMiGvlmPcB8xOkoO-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;strokeColor=#666666;fontColor=#FFFFFF;fontFamily=IBM Plex Serif;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DIBM%2BPlex%2BSerif;align=center;" value="summary.csv" vertex="1">
+                    <mxGeometry height="40" width="160" x="563" y="1039" as="geometry"/>
+                </mxCell>
+                <mxCell id="gjShw6pbCb2032d-MztA-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Text" vertex="1">
+                    <mxGeometry height="30" width="60" x="5270" y="2185" as="geometry"/>
+                </mxCell>
+                <mxCell id="gjShw6pbCb2032d-MztA-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Text" vertex="1">
+                    <mxGeometry height="30" width="60" x="3370" y="9385" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
